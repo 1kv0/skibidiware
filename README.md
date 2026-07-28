@@ -1,8 +1,11 @@
 # skibidiware
 
-Current scripts:
+Scripts:
 
-MM2 coin farm and beachball farm
+Murder mystery 2 Coin farm script
 
-Will update when more scripts get added
-best free script
+ - Collect max coins in ONE minute
+ - Coin ESP
+ - Reset on max coins (to run with alts) 
+ - Automatic low player serverhop count
+ - Stats button to view all your stats ingame
